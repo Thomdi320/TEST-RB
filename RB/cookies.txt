@@ -1,7 +1,0 @@
-# Netscape HTTP Cookie File
-# Written by HTTrack Website Copier
-immortal.st	FALSE	/	TRUE	1829142976	EggyWall_Token	ee43cfc287474c73ae8f8fc48b49da4fb2ae29370c4755c69a0e2f89412e8497
-immortal.st	FALSE	/	FALSE	0	PHPSESSID	fabe01bbb39488612fb7fb66c541c0ea
-#HttpOnly_cdn.discordapp.com	FALSE	/	TRUE	1832167153	__dcfduid	61dc4380faf611f1b289bdf5cc341585
-#HttpOnly_cdn.discordapp.com	FALSE	/	TRUE	1832167153	__sdcfduid	61dc4381faf611f1b289bdf5cc341585683893be668c5efcd5c6573ae1052c9d27e3fced97334b2c67c96324168367dc
-#HttpOnly_.discordapp.com	TRUE	/	TRUE	1797608953	__cf_bm	PpKJ87L7fc4EbKxJTrZrG.nlZhFXPDxgO1o6MN360.A-1797607153.5847971-1.0.1.1-8HY07cQgM3BG1K5Bn_ai2rXIzfsORZq9o5DkM5ZwHNyyfd8k55BFPiJ1YlxWd2CTWqKf3mB4sfgMSv075JLzR3y4HtTUIzt1CUTBqsmv_WpI2_Bl_TTHuy87TGapWLfV
